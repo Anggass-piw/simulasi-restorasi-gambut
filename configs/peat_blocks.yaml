@@ -1,0 +1,18 @@
+# Konfigurasi blok gambut dan skenario restorasi
+days: 365
+rain_scale: 1.0
+block:
+  name: Blok Gambut Sei Ayer (contoh)
+  area_ha: 250
+  specific_yield: 0.12
+  initial_water_table_m: -0.9
+scenarios:
+  - name: baseline_drainase
+    canal_level: -1.10
+    drainage_coeff: 0.60
+  - name: pembasahan_kanal
+    canal_level: -0.45
+    drainage_coeff: 0.35
+  - name: paludikultur
+    canal_level: -0.20
+    drainage_coeff: 0.25
